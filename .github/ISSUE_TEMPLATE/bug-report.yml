@@ -1,0 +1,36 @@
+name: 报告问题 / Bug report
+description: 反馈 AI 项目空间清理器的下载、启动、扫描、清理或更新问题
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: 版本和运行环境
+      description: 请填写应用版本、Windows 版本，以及使用的浏览器。
+      placeholder: 应用 1.1.8，Windows 11 24H2，Edge
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 问题出现在哪一步
+      options:
+        - 下载或校验
+        - 启动或打开窗口
+        - 扫描或目录分类
+        - 复核或清理
+        - 检查或下载更新
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤和结果
+      description: 请写出操作、预期结果和实际结果。涉及扫描或清理时，请用匿名示例注明目录类型和扫描结果。
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: 截图或补充信息
+      description: 上传前请遮挡用户名、真实项目路径和密钥。
